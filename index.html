@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2048</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game">
+      <header class="header">
+        <div>
+          <h1>2048</h1>
+          <p class="subtitle">Combine tiles to reach 2048.</p>
+        </div>
+        <div class="scores">
+          <div class="score-box">
+            <span>Score</span>
+            <div id="score">0</div>
+          </div>
+          <div class="score-box">
+            <span>Best</span>
+            <div id="best">0</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="controls">
+        <button id="new-game" class="btn" type="button">New Game</button>
+        <div class="hint">Use Arrow keys or WASD. Swipe on touch.</div>
+      </div>
+
+      <div class="board-wrapper">
+        <div id="board" class="board" role="grid" aria-label="2048 board"></div>
+        <div id="message" class="message hidden" role="status" aria-live="polite">
+          <div class="message-content">
+            <h2 id="message-title">Game Over</h2>
+            <button id="try-again" class="btn" type="button">Try Again</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
