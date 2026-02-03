@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2048</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div>
+          <h1>2048</h1>
+          <p class="subtitle">Use arrow keys or WASD</p>
+        </div>
+        <div class="score-box" aria-live="polite">
+          <div class="label">Score</div>
+          <div id="score" class="value">0</div>
+        </div>
+      </header>
+
+      <div class="controls">
+        <button id="new-game" type="button">New Game</button>
+      </div>
+
+      <div class="board-wrapper">
+        <div id="board" class="board" aria-label="2048 board"></div>
+        <div id="overlay" class="overlay hidden" aria-hidden="true">
+          <div class="overlay-card">
+            <h2>Game Over</h2>
+            <button id="try-again" type="button">Try Again</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
